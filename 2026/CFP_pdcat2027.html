@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PDCAT2027 COMING!</title>
+  <link rel="icon" href="../favicon.ico">
+  <link href="../vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../css/creative.css" rel="stylesheet">
+  <link href="css/pdcat-dropdown.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800|Merriweather:300,400,700,900&amp;display=swap" rel="stylesheet">
+</head>
+
+<body id="page_top">
+  <div id="navbar-placeholder"></div>
+
+  <section id="dates" class="mt-5 pt-5" aria-labelledby="announcement-title">
+    <div class="container">
+      <h1 id="announcement-title" class="section-heading h2">PDCAT-2027 – Conference Announcement</h1>
+      <p class="text-muted mt-3">
+        The 28<sup>th</sup> International Conference on Parallel and Distributed Computing, Applications and Technologies
+        (PDCAT-2027) is tentatively scheduled for <strong>December 3–5, 2027, in Shenzhen, China</strong>.
+        We warmly welcome researchers and practitioners to join us in Shenzhen and share their latest work.
+        Submission guidelines and deadlines will be announced on the conference website.
+      </p>
+      <p class="text-muted">
+        Please download the PDCAT-2027 announcement below and share it with colleagues who may be interested.
+      </p>
+      <a class="btn btn-primary btn-xl" href="PDCAT-2027.pdf" target="_blank" rel="noopener" style="white-space: normal">
+        Download PDCAT-2027 Announcement (PDF)
+      </a>
+    </div>
+  </section>
+
+  <div id="footer-placeholder"></div>
+  <script src="../vendor/jquery/jquery.min.js"></script>
+  <script src="../vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script>
+    fetch('my_navbar.html')
+      .then(response => response.text())
+      .then(html => {
+        const navbar = document.getElementById('navbar-placeholder');
+        navbar.innerHTML = html;
+        const current = navbar.querySelector('[data-page="CFP_pdcat2027.html"]');
+        if (current) {
+          current.classList.add('active');
+          current.setAttribute('aria-current', 'page');
+        }
+        const dropdown = document.createElement('script');
+        dropdown.src = 'js/pdcat-dropdown.js';
+        document.body.appendChild(dropdown);
+      });
+
+    fetch('my_footer.html')
+      .then(response => response.text())
+      .then(html => {
+        document.getElementById('footer-placeholder').innerHTML = html;
+      });
+  </script>
+</body>
+</html>

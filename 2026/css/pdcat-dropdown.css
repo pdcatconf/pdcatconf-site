@@ -69,5 +69,9 @@
     color:#999;
 }
 
-
-
+@media (min-width: 1200px) {
+    #mainNav.navbar-expand-xl .navbar-nav > .nav-item > .nav-link {
+        padding-inline: 0.5rem;
+        white-space: nowrap;
+    }
+}

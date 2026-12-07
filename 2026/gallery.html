@@ -55,50 +55,52 @@
 
       <div class="row mb-4">
         <div class="col-lg-12 text-center">
-          <h2 class="section-heading text-uppercase">Highlights from PDCAT 2026 on the Gold Coast</h2>
-          <!-- <p class="text-muted">Highlights from PDCAT 2026 on the Gold Coast</p> -->
+          <h2 class="section-heading text-uppercase">Highlights from PDCAT 2026 in Changsha</h2>
         </div>
-      </div>
-
-      <div class="row popup-gallery justify-content-center">
-        <!-- Photo 1 -->
-        <div class="col-lg-4 col-sm-6 mb-4">
-          <a class="portfolio-box" href="img/conf_gallery/1.jpg">
-            <img class="img-fluid" src="img/conf_gallery/1.jpg" alt="PDCAT 2026 photo 1">
-          </a>
-        </div>
-
-        <!-- Photo 2 -->
-        <div class="col-lg-4 col-sm-6 mb-4">
-          <a class="portfolio-box" href="img/conf_gallery/5.jpg">
-            <img class="img-fluid" src="img/conf_gallery/5.jpg" alt="PDCAT 2026 photo 5">
-          </a>
-        </div>
-
       </div>
 
       <div class="row popup-gallery">
-        <!-- Photo 2 -->
         <div class="col-lg-4 col-sm-6 mb-4">
-          <a class="portfolio-box" href="img/conf_gallery/2.jpg">
-            <img class="img-fluid" src="img/conf_gallery/2.jpg" alt="PDCAT 2026 photo 2">
+          <a class="portfolio-box" href="img/conf_gallery/pdcat2026-welcome.jpg">
+            <img class="img-fluid" src="img/conf_gallery/pdcat2026-welcome.jpg" alt="PDCAT 2026 welcome signage at the conference venue"
+              width="2200" height="1466" decoding="async">
           </a>
         </div>
 
-        <!-- Photo 2 -->
         <div class="col-lg-4 col-sm-6 mb-4">
-          <a class="portfolio-box" href="img/conf_gallery/3.jpg">
-            <img class="img-fluid" src="img/conf_gallery/3.jpg" alt="PDCAT 2026 photo 3">
+          <a class="portfolio-box" href="img/conf_gallery/pdcat2026-group-photo.jpg">
+            <img class="img-fluid" src="img/conf_gallery/pdcat2026-group-photo.jpg" alt="PDCAT 2026 group photo in the main conference hall"
+              width="2200" height="1466" decoding="async">
           </a>
         </div>
 
-        <!-- Photo 2 -->
         <div class="col-lg-4 col-sm-6 mb-4">
-          <a class="portfolio-box" href="img/conf_gallery/4.jpg">
-            <img class="img-fluid" src="img/conf_gallery/4.jpg" alt="PDCAT 2026 photo 4">
+          <a class="portfolio-box" href="img/conf_gallery/pdcat2026-quantum-keynote.jpg">
+            <img class="img-fluid" src="img/conf_gallery/pdcat2026-quantum-keynote.jpg" alt="Keynote on quantum machine learning at PDCAT 2026"
+              width="2200" height="1492" decoding="async">
           </a>
         </div>
 
+        <div class="col-lg-4 col-sm-6 mb-4">
+          <a class="portfolio-box" href="img/conf_gallery/pdcat2026-on-device-ai.jpg">
+            <img class="img-fluid" src="img/conf_gallery/pdcat2026-on-device-ai.jpg" alt="PDCAT 2026 presentation on the challenges of on-device AI"
+              width="2200" height="1464" decoding="async" loading="lazy">
+          </a>
+        </div>
+
+        <div class="col-lg-4 col-sm-6 mb-4">
+          <a class="portfolio-box" href="img/conf_gallery/pdcat2026-banquet.jpg">
+            <img class="img-fluid" src="img/conf_gallery/pdcat2026-banquet.jpg" alt="Attendees at the PDCAT 2026 conference banquet"
+              width="2200" height="1466" decoding="async" loading="lazy">
+          </a>
+        </div>
+
+        <div class="col-lg-4 col-sm-6 mb-4">
+          <a class="portfolio-box" href="img/conf_gallery/pdcat2026-awards.jpg">
+            <img class="img-fluid" src="img/conf_gallery/pdcat2026-awards.jpg" alt="Best Student Paper Award presentation at the PDCAT 2026 banquet"
+              width="2200" height="1466" decoding="async" loading="lazy">
+          </a>
+        </div>
       </div>
 
     </div>
@@ -113,10 +115,6 @@
   <script src="../vendor/scrollreveal/scrollreveal.min.js"></script>
   <script src="../vendor/magnific-popup/jquery.magnific-popup.min.js"></script>
 
-  <!-- Custom scripts for this template -->
-  <script src="../js/creative.min.js"></script>
-
-
   <script>
     fetch("my_navbar.html")
       .then(res => res.text())
@@ -128,6 +126,9 @@
             link.classList.add("active");
           }
         });
+        const creative = document.createElement("script");
+        creative.src = "../js/creative.min.js";
+        document.body.appendChild(creative);
       });
   </script>
 
